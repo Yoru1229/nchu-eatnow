@@ -1,0 +1,1225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width,initial-scale=1">
+
+<title>Eat Now — NCHU</title>
+
+<style>
+:root{
+  --bg:#faf8f5;
+  --card:#ffffff;
+  --text:#26231f;
+  --muted:#776f65;
+  --line:#e8e3dc;
+  --brand:#e85b20;
+  --accent:#fff0e6;
+  --green:#168552;
+  --shadow:0 8px 30px #34241408;
+}
+
+body.dark{
+  --bg:#161717;
+  --card:#222424;
+  --text:#f5f2ed;
+  --muted:#b9b3aa;
+  --line:#373a3a;
+  --brand:#ff844b;
+  --accent:#472b1e;
+  --green:#58d69a;
+  --shadow:0 12px 32px #0002;
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family:Inter,"Segoe UI","Microsoft JhengHei",sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  transition:background .25s,color .25s;
+}
+
+button,input,select{
+  font:inherit;
+}
+
+button,select{
+  cursor:pointer;
+}
+
+button{
+  border:1px solid var(--line);
+  color:var(--text);
+  background:var(--card);
+  padding:11px 17px;
+  border-radius:13px;
+  transition:transform .15s,background .2s;
+}
+
+button:hover{
+  transform:translateY(-2px);
+}
+
+button:focus-visible,input:focus-visible,
+select:focus-visible,a:focus-visible{
+  outline:3px solid var(--brand);
+  outline-offset:4px;
+}
+
+button.primary{
+  background:var(--brand);
+  color:white;
+  border-color:var(--brand);
+  font-weight:700;
+}
+
+.wrap{
+  width:min(1160px,92%);
+  margin:auto;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:24px 0;
+  gap:16px;
+}
+
+.logo{
+  font-size:25px;
+  font-weight:950;
+  letter-spacing:-1.5px;
+}
+
+.logo span{color:var(--brand)}
+
+.navbuttons{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+}
+
+.hero{
+  position:relative;
+  overflow:hidden;
+  color:#fff;
+  min-height:315px;
+  border-radius:32px;
+  padding:52px;
+  background:
+    radial-gradient(circle at 90% 20%,#ffb34d 0%,transparent 32%),
+    linear-gradient(120deg,#c83e12,#f77c32);
+}
+
+.hero:after{
+  content:"";
+  width:300px;
+  height:300px;
+  position:absolute;
+  right:-90px;
+  bottom:-160px;
+  border:50px solid #ffffff20;
+  border-radius:50%;
+}
+
+.hero small{
+  font-weight:800;
+  letter-spacing:2px;
+}
+
+.hero h1{
+  position:relative;
+  z-index:1;
+  margin:18px 0;
+  max-width:760px;
+  font-size:clamp(36px,5.8vw,74px);
+  line-height:1.04;
+  letter-spacing:-2px;
+}
+
+.hero p{
+  max-width:650px;
+  line-height:1.7;
+  opacity:.9;
+}
+
+.hero button{
+  margin-top:12px;
+  background:#fff;
+  color:#a8320d;
+  font-weight:800;
+  border:0;
+}
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:14px;
+  margin:20px 0 30px;
+}
+
+.stat{
+  padding:23px;
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:20px;
+  box-shadow:var(--shadow);
+}
+
+.stat strong{
+  display:block;
+  font-size:30px;
+  font-weight:800;
+  margin:0 0 6px;
+}
+
+.stat span{
+  color:var(--muted);
+  font-size:13px;
+}
+
+.toolbar{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  align-items:center;
+}
+
+input,select{
+  border:1px solid var(--line);
+  color:var(--text);
+  background:var(--card);
+  padding:14px;
+  border-radius:14px;
+  min-width:0;
+}
+
+input{
+  flex:1;
+  min-width:190px;
+}
+
+.filters{
+  display:flex;
+  flex-wrap:wrap;
+  gap:9px;
+  padding:16px 0;
+}
+
+.filters button.active{
+  border-color:var(--brand);
+  background:var(--accent);
+  color:var(--brand);
+  font-weight:700;
+}
+
+.heading{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  flex-wrap:wrap;
+  margin:16px 0;
+}
+
+.heading h2{
+  margin:0;
+  font-size:24px;
+}
+
+.muted{
+  color:var(--muted);
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+}
+
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:24px;
+  padding:23px;
+  box-shadow:var(--shadow);
+  transition:transform .2s,border-color .2s;
+  display:flex;
+  flex-direction:column;
+  gap:13px;
+  min-height:270px;
+}
+
+.card:hover{
+  transform:translateY(-4px);
+  border-color:var(--brand);
+}
+
+.cardtop{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.icon{
+  display:grid;
+  place-items:center;
+  width:54px;
+  height:54px;
+  font-size:29px;
+  background:var(--accent);
+  border-radius:17px;
+}
+
+.heart{
+  padding:5px 10px;
+  font-size:24px;
+  border:none;
+  color:var(--muted);
+}
+
+.heart.saved{
+  color:#ef4562;
+}
+
+.card h3{
+  font-size:19px;
+  line-height:1.4;
+  margin:0;
+}
+
+.card .subtitle{
+  font-size:13px;
+  color:var(--muted);
+  margin-top:4px;
+}
+
+.meta{
+  display:flex;
+  gap:6px;
+  flex-wrap:wrap;
+}
+
+.tag{
+  font-size:12px;
+  font-weight:600;
+  padding:6px 9px;
+  background:var(--bg);
+  border-radius:8px;
+  color:var(--muted);
+}
+
+.open{
+  color:var(--green);
+  font-weight:750;
+}
+
+.warning{
+  color:var(--brand);
+}
+
+.bottom{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  margin-top:auto;
+  padding-top:12px;
+  border-top:1px solid var(--line);
+}
+
+.price{
+  font-weight:800;
+}
+
+.details{
+  border:0;
+  background:var(--accent);
+  color:var(--brand);
+  font-weight:700;
+  padding:9px 13px;
+}
+
+.empty{
+  grid-column:1/-1;
+  padding:70px 20px;
+  text-align:center;
+  color:var(--muted);
+}
+
+.load{
+  text-align:center;
+  margin:30px;
+}
+
+dialog{
+  border:1px solid var(--line);
+  border-radius:25px;
+  background:var(--card);
+  color:var(--text);
+  padding:28px;
+  width:min(540px,92%);
+  max-height:88vh;
+}
+
+dialog::backdrop{
+  background:#0008;
+  backdrop-filter:blur(4px);
+}
+
+.modal-top{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  align-items:flex-start;
+}
+
+.modal-top h2{
+  margin:0;
+  font-size:25px;
+}
+
+.modal-top button{
+  padding:7px 13px;
+}
+
+.hours-row{
+  display:flex;
+  justify-content:space-between;
+  padding:10px 0;
+  gap:16px;
+  border-bottom:1px solid var(--line);
+  font-size:14px;
+}
+
+.hours-row span:last-child{
+  text-align:right;
+}
+
+footer{
+  margin:35px auto;
+  color:var(--muted);
+  padding:25px 0;
+  border-top:1px solid var(--line);
+  font-size:13px;
+  line-height:1.8;
+}
+
+.map{
+  display:inline-block;
+  padding:12px 16px;
+  color:white;
+  background:var(--brand);
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:700;
+}
+
+@media(max-width:900px){
+  .grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+
+  .stats{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media(max-width:560px){
+  .grid{
+    grid-template-columns:1fr;
+  }
+
+  .hero{
+    padding:28px;
+    min-height:270px;
+  }
+
+  .hero h1{
+    letter-spacing:-1px;
+  }
+
+  nav{
+    flex-wrap:wrap;
+  }
+
+  .toolbar>*{
+    flex:1 1 140px;
+  }
+
+  .stat{
+    padding:17px;
+  }
+
+  .card{
+    min-height:240px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrap">
+
+<nav>
+  <div class="logo">
+    eat<span>now.</span>
+  </div>
+
+  <div class="navbuttons">
+    <button id="lang">繁體中文</button>
+    <button id="theme" aria-label="Theme">☾</button>
+  </div>
+</nav>
+
+<section class="hero">
+  <small>NCHU / EAT NOW 2.0</small>
+  <h1 id="headline"></h1>
+  <p id="description"></p>
+  <button id="random"></button>
+</section>
+
+<section class="stats" id="stats"></section>
+
+<div class="toolbar">
+  <input id="search" type="search">
+
+  <select id="area"></select>
+
+  <select id="category"></select>
+
+  <select id="sort"></select>
+</div>
+
+<div class="filters">
+  <button id="open"></button>
+  <button id="verified"></button>
+  <button id="favorite"></button>
+  <button id="budget"></button>
+  <button id="reset"></button>
+</div>
+
+<div class="heading">
+  <h2 id="resultTitle"></h2>
+  <span id="clock" class="muted"></span>
+</div>
+
+<section class="grid" id="grid"></section>
+
+<div class="load">
+  <button id="more"></button>
+</div>
+
+<footer id="footer"></footer>
+
+</div>
+
+<dialog id="detail"></dialog>
+
+<script>
+const data = __RESTAURANT_DATA__;
+
+const $ = id => document.getElementById(id);
+
+function readStorage(key, fallback){
+  try{
+    return localStorage.getItem(key) || fallback;
+  }catch{
+    return fallback;
+  }
+}
+
+function saveStorage(key, value){
+  try{
+    localStorage.setItem(key, value);
+  }catch{}
+}
+
+let zh = readStorage("eat-language","en")==="zh";
+
+let favorites;
+
+try{
+  favorites = new Set(
+    JSON.parse(readStorage("eat-favorites","[]"))
+  );
+}catch{
+  favorites = new Set();
+}
+
+let onlyOpen=false;
+let onlyVerified=false;
+let onlyFavorite=false;
+let cheap=false;
+let visible=12;
+let filtered=[];
+let lastPick=null;
+
+const tr=(cn,en)=>zh?cn:en;
+
+const escapeHTML=value=>String(value??"")
+  .replaceAll("&","&amp;")
+  .replaceAll("<","&lt;")
+  .replaceAll(">","&gt;")
+  .replaceAll('"',"&quot;")
+  .replaceAll("'","&#39;");
+
+const iconMap={
+  "飯類":"🍚",
+  "麵食小吃":"🍜",
+  "日式":"🍣",
+  "西式":"🍔",
+  "素食":"🥬",
+  "健康餐":"🥗",
+  "飲料":"🧋",
+  "甜點冰品":"🍨",
+  "烤肉滷味":"🍢",
+  "早餐":"🍳",
+  "咖啡廳":"☕",
+  "韓式":"🍲",
+  "火鍋":"🥘",
+  "炸物":"🍗"
+};
+
+function nameOf(r){
+  return zh?r.name:(r.name_en||r.name);
+}
+
+function typeOf(r){
+  return zh?r.food_type:
+    (r.food_type_en||r.food_type);
+}
+
+function areaOf(r){
+  return zh?r.area:
+    (r.area_en||r.area);
+}
+
+function taiwanNow(){
+  const parts=new Intl.DateTimeFormat(
+    "en-GB",
+    {
+      timeZone:"Asia/Taipei",
+      weekday:"short",
+      hour:"2-digit",
+      minute:"2-digit",
+      hourCycle:"h23"
+    }
+  ).formatToParts(new Date());
+
+  const p=Object.fromEntries(
+    parts.map(x=>[x.type,x.value])
+  );
+
+  const days={
+    Mon:1,Tue:2,Wed:3,Thu:4,
+    Fri:5,Sat:6,Sun:7
+  };
+
+  return {
+    day:days[p.weekday],
+    minute:Number(p.hour)*60+Number(p.minute),
+    clock:p.hour+":"+p.minute
+  };
+}
+
+function remaining(r,now){
+  const previous=now.day===1?7:now.day-1;
+
+  let best=-1;
+
+  for(const slot of r.hours){
+    if(
+      slot.day===now.day &&
+      slot.open<=now.minute &&
+      now.minute<slot.close
+    ){
+      best=Math.max(
+        best,
+        slot.close-now.minute
+      );
+    }
+
+    if(
+      slot.day===previous &&
+      slot.close>1440 &&
+      now.minute+1440<slot.close
+    ){
+      best=Math.max(
+        best,
+        slot.close-now.minute-1440
+      );
+    }
+  }
+
+  return best;
+}
+
+function timeText(m){
+  if(m===1440)return "24:00";
+
+  const next=m>1440;
+
+  if(next)m-=1440;
+
+  return(
+    (next?tr("次日 ","Next day "):"")+
+    String(Math.floor(m/60)).padStart(2,"0")+
+    ":"+
+    String(m%60).padStart(2,"0")
+  );
+}
+
+function price(r){
+  if(Number.isFinite(r.price_min)&&Number.isFinite(r.price_max)){
+    return "NT$"+r.price_min+
+      (r.price_min===r.price_max?
+        "":"–"+r.price_max);
+  }
+
+  return ({
+    1:"~NT$100",
+    2:"~NT$200",
+    3:">NT$200"
+  })[r.price_level]||tr("價位未知","Unknown price");
+}
+
+function priceKey(r){
+  if(Number.isFinite(r.price_min)&&Number.isFinite(r.price_max)){
+    return(
+      Number(r.price_min)+Number(r.price_max)
+    )/2;
+  }
+
+  return Number(r.price_level)>0
+    ? Number(r.price_level)*100
+    : Infinity;
+}
+
+function dataLabel(r){
+  if(r.review_required)
+    return tr("⚠ 資料仍待核對","⚠ Needs further checking");
+  return r.verified?
+    tr("✓ 已標記確認","✓ Verified record"):
+    tr("尚未確認","Unverified");
+}
+
+function noteBlock(r){
+  const note=zh?r.note:r.note_en;   // 英文介面沒有英文備註就不顯示
+  let html="";
+  if(note)html+=`<p>${escapeHTML(note)}</p>`;
+  if(r.review_required)
+    html+=`<p class="warning">${tr(
+      "部分資料仍待核對，出發前請再次確認。",
+      "Some information requires further verification.")}</p>`;
+  return html;
+}
+
+function option(value,label){
+  return `<option value="${escapeHTML(value)}">
+    ${escapeHTML(label)}
+  </option>`;
+}
+
+function setup(){
+  document.documentElement.lang=zh?"zh-Hant":"en";
+
+  $("lang").textContent=zh?"English":"繁體中文";
+
+  $("headline").textContent=tr(
+    "今天，想吃什麼？",
+    "Good food. Right now."
+  );
+
+  $("description").textContent=tr(
+    "探索中興大學與忠孝夜市周邊美食，找到現在就能享用的下一餐。",
+    "Discover restaurants around NCHU and Zhongxiao Night Market. Your next meal is just a click away."
+  );
+
+  $("random").textContent=tr(
+    "🎲 幫我選一間",
+    "🎲 Surprise me"
+  );
+
+  $("search").placeholder=tr(
+    "搜尋店名、類型或地址…",
+    "Search restaurants, categories or addresses…"
+  );
+
+  $("open").textContent=tr(
+    "營業中","Open now"
+  );
+
+  $("verified").textContent=tr(
+    "已確認資料","Verified records"
+  );
+
+  $("favorite").textContent=tr(
+    "♡ 我的最愛","♡ Favorites"
+  );
+
+  $("budget").textContent=tr(
+    "平均百元內","Average ≤ NT$100"
+  );
+
+  $("reset").textContent=tr(
+    "重設條件","Reset"
+  );
+
+  $("more").textContent=tr(
+    "載入更多","Show more"
+  );
+
+  const oldCategory=$("category").value;
+  const oldArea=$("area").value;
+  const oldSort=$("sort").value;
+
+  const types=new Map(
+    data.map(r=>[r.food_type,typeOf(r)])
+  );
+
+  const areas=new Map(
+    data.map(r=>[r.area,areaOf(r)])
+  );
+
+  $("category").innerHTML=
+    option("",tr("全部類別","All categories"))+
+    [...types].map(
+      ([key,value])=>option(key,value)
+    ).join("");
+
+  $("area").innerHTML=
+    option("",tr("全部區域","All areas"))+
+    [...areas].map(
+      ([key,value])=>option(key,value)
+    ).join("");
+
+  $("sort").innerHTML=
+    option("id",tr("預設排序","Default"))+
+    option("low",tr("價格低到高","Price: Low to High"))+
+    option("high",tr("價格高到低","Price: High to Low"))+
+    option("closing",tr("即將打烊","Closing soon"));
+
+  $("category").value=oldCategory;
+  $("area").value=oldArea;
+  $("sort").value=oldSort||"id";
+
+  $("footer").textContent=tr(
+    "NCHU Eat-Now 2.0｜中興大學學生期末專題。營業時間可能變動，資料確認標記沿用原始資料集，出發前請再次向店家確認。",
+    "NCHU Eat-Now 2.0 · Student project. Opening hours may change. Verification flags come from the original dataset. Please check before visiting."
+  );
+}
+
+function render(){
+  const now=taiwanNow();
+
+  const openCount=data.filter(
+    r=>remaining(r,now)>=0
+  ).length;
+
+  const stats=[
+    [data.length,tr("收錄店家","Restaurants")],
+    [openCount,tr("目前營業","Open now")],
+    [new Set(data.map(r=>r.food_type)).size,
+      tr("餐點分類","Categories")],
+    [favorites.size,tr("我的最愛","Favorites")]
+  ];
+
+  $("stats").innerHTML=stats.map(
+    ([value,label])=>`
+      <div class="stat">
+        <strong>${value}</strong>
+        <span>${label}</span>
+      </div>`
+  ).join("");
+
+  $("clock").textContent=
+    tr("台灣時間 ","Taiwan time ")+now.clock;
+
+  const key=$("search").value
+    .trim()
+    .toLowerCase();
+
+  filtered=data.filter(r=>{
+    const text=[
+      r.name,r.name_en,r.id,
+      r.address,r.food_type,
+      r.food_type_en,r.area,r.area_en
+    ].join(" ").toLowerCase();
+
+    if(key&&!text.includes(key))return false;
+
+    if(onlyOpen&&remaining(r,now)<0)
+      return false;
+
+    if(onlyVerified&&!r.verified)
+      return false;
+
+    if(onlyFavorite&&!favorites.has(r.id))
+      return false;
+
+    if(cheap&&Number(r.price_level)!==1)
+      return false;
+
+    if($("area").value&&
+       r.area!==$("area").value)
+      return false;
+
+    if($("category").value&&
+       r.food_type!==$("category").value)
+      return false;
+
+    return true;
+  });
+
+  const sort=$("sort").value;
+
+  if(sort==="low"||sort==="high"){
+    filtered.sort((a,b)=>{
+      const x=priceKey(a);
+      const y=priceKey(b);
+
+      if(x===y)return 0;
+      if(!Number.isFinite(x))return 1;
+      if(!Number.isFinite(y))return -1;
+
+      return sort==="low"?x-y:y-x;
+    });
+  }
+
+  if(sort==="closing"){
+    filtered.sort((a,b)=>{
+      const x=remaining(a,now);
+      const y=remaining(b,now);
+
+      return(x<0?Infinity:x)-
+            (y<0?Infinity:y);
+    });
+  }
+
+  $("resultTitle").textContent=
+    tr("探索美食 · ","Explore · ")+filtered.length;
+
+  for(const [id,active] of [
+    ["open",onlyOpen],
+    ["verified",onlyVerified],
+    ["favorite",onlyFavorite],
+    ["budget",cheap]
+  ]){
+    $(id).classList.toggle("active",active);
+    $(id).setAttribute("aria-pressed",String(active));
+  }
+
+  $("grid").innerHTML=filtered
+    .slice(0,visible)
+    .map(r=>{
+      const rem=remaining(r,now);
+
+      const status=!r.hours.length
+        ?tr("時間未知","Hours unknown")
+        :rem<0
+        ?tr("休息中","Closed")
+        :rem<=60
+        ?rem+tr(" 分鐘後打烊"," min left")
+        :tr("營業中","Open now");
+
+      const saved=favorites.has(r.id);
+
+      return `
+      <article class="card">
+        <div class="cardtop">
+          <div class="icon">
+            ${iconMap[r.food_type]||"🍽️"}
+          </div>
+
+          <button
+            class="heart ${saved?"saved":""}"
+            data-fav="${escapeHTML(r.id)}"
+            aria-label="${tr("收藏","Favorite")}">
+            ${saved?"♥":"♡"}
+          </button>
+        </div>
+
+        <div>
+          <h3>${escapeHTML(nameOf(r))}</h3>
+          <div class="subtitle">
+            ${escapeHTML(zh?r.name_en:r.name)}
+          </div>
+        </div>
+
+        <div class="meta">
+          <span class="tag">
+            ${escapeHTML(typeOf(r))}
+          </span>
+          <span class="tag">
+            ${escapeHTML(areaOf(r))}
+          </span>
+        </div>
+
+        <div class="${rem<0?"muted":
+          rem<=60?"warning":"open"}">
+          ● ${status}
+        </div>
+
+        <small class="${r.verified?"open":"muted"}">
+          ${dataLabel(r)}
+        </small>
+
+        <div class="bottom">
+          <span class="price">
+            ${escapeHTML(price(r))}
+          </span>
+
+          <button
+            class="details"
+            data-detail="${escapeHTML(r.id)}">
+            ${tr("查看詳情","Details")} →
+          </button>
+        </div>
+      </article>`;
+    }).join("");
+
+  if(!filtered.length){
+    $("grid").innerHTML=
+      `<div class="empty">${
+        tr("沒有符合條件的店家，試試其他條件。",
+           "No results. Try different filters.")
+      }</div>`;
+  }
+
+  $("more").hidden=filtered.length<=visible;
+}
+
+function showDetail(r){
+  const days=zh
+    ?["","星期一","星期二","星期三","星期四",
+      "星期五","星期六","星期日"]
+    :["","Monday","Tuesday","Wednesday",
+      "Thursday","Friday","Saturday","Sunday"];
+
+  const hours=days.slice(1).map((name,i)=>{
+    const slots=r.hours.filter(
+      slot=>slot.day===i+1
+    );
+
+    const value=slots.length
+      ?slots.map(
+         slot=>timeText(slot.open)+
+         " – "+timeText(slot.close)
+       ).join("<br>")
+      :r.hours.length
+       ?tr("公休","Closed")
+       :tr("時間未知","Unknown");
+
+    return `
+      <div class="hours-row">
+        <span>${name}</span>
+        <span>${value}</span>
+      </div>`;
+  }).join("");
+
+  const mapURL=
+    "https://www.google.com/maps/search/?api=1&query="+
+    encodeURIComponent(
+      r.name+" "+r.address+" 台中"
+    );
+
+  $("detail").innerHTML=`
+    <div class="modal-top">
+      <div>
+        <h2>${escapeHTML(nameOf(r))}</h2>
+        <p class="muted">
+          ${escapeHTML(zh?r.name_en:r.name)}
+        </p>
+      </div>
+      <button id="closeDialog">×</button>
+    </div>
+
+    <p>
+      ${escapeHTML(typeOf(r))} ·
+      ${escapeHTML(price(r))}
+    </p>
+
+    <p>
+      📍 ${escapeHTML(
+        r.address||tr("地址未知","Unknown address")
+      )}
+    </p>
+
+    <p>
+      ☎ ${escapeHTML(
+        r.phone||tr("電話未知","Unknown phone")
+      )}
+    </p>
+
+    <h3>${tr("每週營業時間","Opening hours")}</h3>
+
+    ${hours}
+
+    <p class="${r.verified?"open":"warning"}">
+      ${r.verified?
+        tr("資料集標記為已確認",
+           "Marked as verified in the dataset"):
+        tr("尚未確認，請出發前再次核對",
+           "Unverified. Check before visiting.")}
+    </p>
+
+    ${noteBlock(r)}
+
+    <a class="map"
+       target="_blank"
+       rel="noopener noreferrer"
+       href="${escapeHTML(mapURL)}">
+       ${tr("Google Maps 導航","Open Google Maps")} ↗
+    </a>
+  `;
+
+  $("closeDialog").onclick=()=>$("detail").close();
+
+  if(!$("detail").open)
+    $("detail").showModal();
+}
+
+$("grid").addEventListener("click",event=>{
+  const button=event.target.closest("button");
+
+  if(!button)return;
+
+  if(button.dataset.fav){
+    const id=button.dataset.fav;
+
+    if(favorites.has(id))
+      favorites.delete(id);
+    else
+      favorites.add(id);
+
+    saveStorage(
+      "eat-favorites",
+      JSON.stringify([...favorites])
+    );
+
+    render();
+  }
+
+  if(button.dataset.detail){
+    const r=data.find(
+      r=>r.id===button.dataset.detail
+    );
+
+    if(r)showDetail(r);
+  }
+});
+
+$("random").onclick=()=>{
+  const now=taiwanNow();
+
+  let candidates=filtered.filter(
+    r=>remaining(r,now)>=0
+  );
+
+  if(candidates.length>1){
+    candidates=candidates.filter(
+      r=>r.id!==lastPick
+    );
+  }
+
+  if(!candidates.length){
+    alert(tr(
+      "目前篩選條件下沒有營業中的餐廳。",
+      "No open restaurants match your filters."
+    ));
+    return;
+  }
+
+  const r=candidates[
+    Math.floor(Math.random()*candidates.length)
+  ];
+
+  lastPick=r.id;
+
+  showDetail(r);
+};
+
+$("lang").onclick=()=>{
+  zh=!zh;
+  saveStorage("eat-language",zh?"zh":"en");
+  setup();
+  render();
+};
+
+$("theme").onclick=()=>{
+  document.body.classList.toggle("dark");
+
+  saveStorage(
+    "eat-theme",
+    document.body.classList.contains("dark")
+      ?"dark":"light"
+  );
+};
+
+if(readStorage("eat-theme","light")==="dark"){
+  document.body.classList.add("dark");
+}
+
+function refresh(){
+  visible=12;
+  render();
+}
+
+$("open").onclick=()=>{
+  onlyOpen=!onlyOpen;
+  refresh();
+};
+
+$("verified").onclick=()=>{
+  onlyVerified=!onlyVerified;
+  refresh();
+};
+
+$("favorite").onclick=()=>{
+  onlyFavorite=!onlyFavorite;
+  refresh();
+};
+
+$("budget").onclick=()=>{
+  cheap=!cheap;
+  refresh();
+};
+
+$("search").oninput=refresh;
+$("category").onchange=refresh;
+$("area").onchange=refresh;
+$("sort").onchange=refresh;
+
+$("more").onclick=()=>{
+  visible+=12;
+  render();
+};
+
+$("reset").onclick=()=>{
+  onlyOpen=false;
+  onlyVerified=false;
+  onlyFavorite=false;
+  cheap=false;
+
+  $("search").value="";
+  $("category").value="";
+  $("area").value="";
+  $("sort").value="id";
+
+  refresh();
+};
+
+setup();
+render();
+
+setInterval(render,60000);
+</script>
+
+</body>
+</html>

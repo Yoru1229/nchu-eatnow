@@ -1,0 +1,9 @@
+bin/
+obj/
+*.exe
+*.layout
+*.depend
+eatnow
+data/favorites.txt
+data/language.txt
+__pycache__/

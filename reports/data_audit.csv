@@ -1,0 +1,340 @@
+﻿id,issue,detail
+R001,Manual review required,魯肉飯與肉羹湯；價位為「銅板價」報導用語；另有報導指已搬到有恆街與忠孝路口，地址待確認
+R001,Unverified restaurant,魯肉莊
+R002,Manual review required,古早味豆花與客家麻糬；來源對營業時間不一致（06:00-17:00 或 10:00-17:00週一公休），此處採06:00-17:00，待確認
+R002,Missing address,忠孝豆花
+R002,Unverified restaurant,忠孝豆花
+R003,Unverified restaurant,茗陽甘蔗牛奶大王
+R004,Unverified restaurant,味泉米糕
+R005,Unverified restaurant,小川家日式咖哩
+R006,Unverified restaurant,正老牌麵線糊
+R007,Unverified restaurant,忠孝烤肉
+R008,Unverified restaurant,夜夜見來蛋包飯
+R009,Unverified restaurant,廣式滷味
+R010,Unverified restaurant,蔡家豆花
+R011,Unverified restaurant,怪獸披薩
+R012,Manual review required,雞胸肉餐約110元；位於「正門」附近（推測為興大正門），上午與傍晚分兩段營業
+R012,Missing address,一日健食
+R012,Unverified restaurant,一日健食
+R013,Manual review required,雞胸肉100g 110元、打拋豬130元；位於「正門」附近（推測為興大正門）
+R013,Missing address,糧倉纖健水煮
+R013,Unverified restaurant,糧倉纖健水煮
+R014,Manual review required,原始備註：現榨果汁與烤吐司；營業至凌晨（自動補齊，建議核對Google Maps）
+R014,Missing source,清心水果牛乳大王
+R014,Unverified restaurant,清心水果牛乳大王
+R015,Manual review required,素食飯麵；營業至24:00；米糕30元、炸豆腐25元（開始時間待確認）
+R015,Missing source,唯吾知足自在素食
+R015,Unverified restaurant,唯吾知足自在素食
+R016,Manual review required,原始備註：滷味與鹽酥雞；位於正老牌麵線糊前面（自動補齊，建議核對）
+R016,Missing source,真好味東山鴨頭
+R016,Unverified restaurant,真好味東山鴨頭
+R017,Manual review required,原始備註：忠孝路94號；青菜30元、魷魚羹飯麵（自動補齊，建議核對）
+R017,Missing source,沙茶魷魚羹
+R017,Unverified restaurant,沙茶魷魚羹
+R018,Manual review required,原始備註：老字號古早味紅茶與鮮榨果汁（自動補齊，建議核對）
+R018,Missing source,炎伯紅茶
+R018,Unverified restaurant,炎伯紅茶
+R019,Manual review required,原始備註：當歸鴨麵線、米血；週三常公休（自動補齊，建議核對）
+R019,Missing source,鴨娘當歸鴨麵線
+R019,Unverified restaurant,鴨娘當歸鴨麵線
+R020,Manual review required,原始備註：復興路三段；牛丼約50元起；機器點餐（自動補齊，建議核對）
+R020,Missing source,勇者!請留步 牛丼咖哩
+R020,Unverified restaurant,勇者!請留步 牛丼咖哩
+R021,Manual review required,原始備註：日式咖哩；招牌起司豬排咖哩飯約200元（自動補齊，建議核對）
+R021,Missing source,雙醬咖哩 興大忠孝店
+R021,Unverified restaurant,雙醬咖哩 興大忠孝店
+R022,Missing source,阿喜家蘿蔔糕
+R022,Unverified restaurant,阿喜家蘿蔔糕
+R023,Manual review required,原始備註：素食；粉漿蛋餅、香椿水煎包（自動補齊，建議核對）
+R023,Missing source,味聖素食
+R023,Unverified restaurant,味聖素食
+R024,Missing source,阿肥牛肉麵
+R024,Unverified restaurant,阿肥牛肉麵
+R025,Missing source,華夫早餐
+R025,Unverified restaurant,華夫早餐
+R026,Duplicate phone,04-2285-6262
+R026,Missing source,老夫子牛肉麵
+R026,Unverified restaurant,老夫子牛肉麵
+R027,Missing source,香港吉仕達燒臘
+R027,Unverified restaurant,香港吉仕達燒臘
+R028,Missing source,小時代眷村美食
+R028,Unverified restaurant,小時代眷村美食
+R029,Missing source,圓廳自助餐
+R029,Unverified restaurant,圓廳自助餐
+R030,Duplicate phone,04-2285-8338
+R030,Manual review required,原始備註：個人小火鍋；類型依下拉選單歸入麵食小吃
+R030,Missing source,三媽臭臭鍋 忠孝店
+R030,Unverified restaurant,三媽臭臭鍋 忠孝店
+R031,Duplicate phone,04-2287-4361
+R031,Missing source,大胖排骨飯
+R031,Unverified restaurant,大胖排骨飯
+R032,Missing source,徐大姊炸香香
+R032,Unverified restaurant,徐大姊炸香香
+R033,Missing source,喫茶小舖 興大店
+R033,Unverified restaurant,喫茶小舖 興大店
+R034,Manual review required,原始備註：高預算(分級3)測試店家；日式炸牛排定食用餐
+R034,Missing source,嵐山炸牛排 台中大里永隆店
+R034,Unverified restaurant,嵐山炸牛排 台中大里永隆店
+R035,Manual review required,原始備註：高預算(分級3)測試店家；興大附近早午餐簡餐
+R035,Missing source,森沐咖啡
+R035,Unverified restaurant,森沐咖啡
+R036,Missing source,西濱蛋炒飯
+R036,Unverified restaurant,西濱蛋炒飯
+R037,Duplicate phone,04-2287-4361
+R037,Missing source,南台中肉圓
+R037,Unverified restaurant,南台中肉圓
+R038,Duplicate phone,04-2285-8338
+R038,Missing source,永德堂薏仁牛奶
+R038,Unverified restaurant,永德堂薏仁牛奶
+R039,Missing source,佳佳牛乳大王
+R039,Unverified restaurant,佳佳牛乳大王
+R040,Missing source,合榭創意板燒小廚
+R040,Unverified restaurant,合榭創意板燒小廚
+R041,Missing source,美乃屋麵包
+R041,Unverified restaurant,美乃屋麵包
+R042,Missing source,忠孝路老牌麻油雞
+R042,Unverified restaurant,忠孝路老牌麻油雞
+R043,Missing source,永興堂青草茶
+R043,Unverified restaurant,永興堂青草茶
+R044,Missing source,阿義紅茶冰 忠孝店
+R044,Unverified restaurant,阿義紅茶冰 忠孝店
+R045,Missing source,忠孝夜市潤餅
+R045,Unverified restaurant,忠孝夜市潤餅
+R046,Missing source,德記雲吞麵
+R046,Unverified restaurant,德記雲吞麵
+R047,Missing source,一級棒讚碳烤
+R047,Unverified restaurant,一級棒讚碳烤
+R048,Missing source,臭霸王臭豆腐
+R048,Unverified restaurant,臭霸王臭豆腐
+R049,Missing source,船頭蚵仔煎
+R049,Unverified restaurant,船頭蚵仔煎
+R050,Missing source,鼎王麻辣鍋 忠孝店
+R050,Unverified restaurant,鼎王麻辣鍋 忠孝店
+R051,Missing source,忠孝夜市熊手包
+R051,Unverified restaurant,忠孝夜市熊手包
+R052,Missing source,正宗嘉義火雞肉飯 忠孝店
+R052,Unverified restaurant,正宗嘉義火雞肉飯 忠孝店
+R053,Missing source,八方雲集 台中忠孝店
+R053,Unverified restaurant,八方雲集 台中忠孝店
+R054,Missing source,四海遊龍 忠孝店
+R054,Unverified restaurant,四海遊龍 忠孝店
+R055,Missing source,大苑子 台中忠孝店
+R055,Unverified restaurant,大苑子 台中忠孝店
+R056,Missing source,50嵐 忠孝店
+R056,Unverified restaurant,50嵐 忠孝店
+R057,Missing source,麻古茶坊 台中忠孝店
+R057,Unverified restaurant,麻古茶坊 台中忠孝店
+R058,Missing source,清原芋圓 台中忠孝店
+R058,Unverified restaurant,清原芋圓 台中忠孝店
+R059,Missing source,古早味大腸包小腸
+R059,Unverified restaurant,古早味大腸包小腸
+R060,Missing source,忠孝路章魚小丸子
+R060,Unverified restaurant,忠孝路章魚小丸子
+R061,Missing source,韓鄉韓國料理 興大店
+R061,Unverified restaurant,韓鄉韓國料理 興大店
+R062,Missing source,高品之屋日式料理
+R062,Unverified restaurant,高品之屋日式料理
+R063,Missing source,學府路水煎包
+R063,Unverified restaurant,學府路水煎包
+R064,Missing source,小木屋鬆餅 興大店
+R064,Unverified restaurant,小木屋鬆餅 興大店
+R065,Missing source,麥當勞 台中學府店
+R065,Unverified restaurant,麥當勞 台中學府店
+R066,Missing source,肯德基 台中學府店
+R066,Unverified restaurant,肯德基 台中學府店
+R067,Missing source,摩斯漢堡 興大店
+R067,Unverified restaurant,摩斯漢堡 興大店
+R068,Missing source,八方雲集 台中學府店
+R068,Unverified restaurant,八方雲集 台中學府店
+R069,Missing source,三媽臭臭鍋 學府店
+R069,Unverified restaurant,三媽臭臭鍋 學府店
+R070,Missing source,NU PASTA 台中興大店
+R070,Unverified restaurant,NU PASTA 台中興大店
+R071,Missing source,晨間廚房 台中學府店
+R071,Unverified restaurant,晨間廚房 台中學府店
+R072,Missing source,弘爺漢堡 學府店
+R072,Unverified restaurant,弘爺漢堡 學府店
+R073,Missing source,迷客夏 台中興大店
+R073,Unverified restaurant,迷客夏 台中興大店
+R074,Missing source,可不可熟成紅茶 台中學府店
+R074,Unverified restaurant,可不可熟成紅茶 台中學府店
+R075,Missing source,得正 台中興大計畫
+R075,Unverified restaurant,得正 台中興大計畫
+R076,Missing source,中興大學學生餐廳-維澈樓美食街
+R076,Unverified restaurant,中興大學學生餐廳-維澈樓美食街
+R077,Missing source,仁義街無名麵攤
+R077,Unverified restaurant,仁義街無名麵攤
+R078,Duplicate address,台中市南區仁義街88號
+R078,Missing source,仁義街雞肉飯
+R078,Unverified restaurant,仁義街雞肉飯
+R079,Missing source,頂橋三巷平價自助餐
+R079,Unverified restaurant,頂橋三巷平價自助餐
+R080,Missing source,興大南門路燒臘快餐
+R080,Unverified restaurant,興大南門路燒臘快餐
+R081,Missing source,南門蒸餃
+R081,Unverified restaurant,南門蒸餃
+R082,Missing source,興大國光路控肉飯
+R082,Unverified restaurant,興大國光路控肉飯
+R083,Missing source,築間幸福鍋物 台中中興店
+R083,Unverified restaurant,築間幸福鍋物 台中中興店
+R084,Manual review required,原始備註：王品集團平價石頭火鍋（分級3測試店家）
+R084,Missing source,石二鍋 台中美村南店
+R084,Unverified restaurant,石二鍋 台中美村南店
+R085,Missing source,美村南路鴨肉飯
+R085,Unverified restaurant,美村南路鴨肉飯
+R086,Missing source,興大路咖哩專賣店
+R086,Unverified restaurant,興大路咖哩專賣店
+R087,Missing source,森沐健康餐盒 興大店
+R087,Unverified restaurant,森沐健康餐盒 興大店
+R088,Missing source,能量小姐 台中興大店
+R088,Unverified restaurant,能量小姐 台中興大店
+R089,Missing source,蔬食計畫 興大周邊素食
+R089,Unverified restaurant,蔬食計畫 興大周邊素食
+R090,Missing source,興大路豆花冰品
+R090,Unverified restaurant,興大路豆花冰品
+R091,Missing source,復興路三段日式拉麵
+R091,Unverified restaurant,復興路三段日式拉麵
+R092,Missing source,忠孝路與合作街口鹹酥雞
+R092,Unverified restaurant,忠孝路與合作街口鹹酥雞
+R093,Missing source,忠孝路現炒海產熱炒
+R093,Unverified restaurant,忠孝路現炒海產熱炒
+R094,Missing source,翡翠北方麵食館
+R094,Unverified restaurant,翡翠北方麵食館
+R095,Missing source,學田有藝
+R095,Unverified restaurant,學田有藝
+R096,Missing source,聞香牛肉麵(興大創始店)
+R096,Unverified restaurant,聞香牛肉麵(興大創始店)
+R097,Duplicate phone,04-2285-6262
+R097,Missing source,聞香牛肉麵(仁義店)
+R097,Unverified restaurant,聞香牛肉麵(仁義店)
+R098,Missing source,上豪燒臘快餐
+R098,Unverified restaurant,上豪燒臘快餐
+R099,Missing source,嘉義火雞肉飯(南門路)
+R099,Unverified restaurant,嘉義火雞肉飯(南門路)
+R100,Missing source,禾舍 Brunch & Bistro
+R100,Unverified restaurant,禾舍 Brunch & Bistro
+R101,Missing source,找餐店 Brunch 南區南門店
+R101,Unverified restaurant,找餐店 Brunch 南區南門店
+R102,Missing source,弘爺漢堡 南門店
+R102,Unverified restaurant,弘爺漢堡 南門店
+R103,Missing source,塩之友物×嗜啡對厝
+R103,Unverified restaurant,塩之友物×嗜啡對厝
+R104,Duplicate address,台中市南區仁義街109號
+R104,Missing source,小慢慢義大利麵
+R104,Unverified restaurant,小慢慢義大利麵
+R105,Missing source,仁義街女宿對面沾醬排骨飯
+R105,Unverified restaurant,仁義街女宿對面沾醬排骨飯
+R106,Missing source,巴部屋工房
+R106,Unverified restaurant,巴部屋工房
+R107,Missing source,品味簡餐·快炒
+R107,Unverified restaurant,品味簡餐·快炒
+R108,Verified but missing last_verified date,中興奶茶
+R109,Missing source,男宿生活圈水餃麵食館
+R109,Unverified restaurant,男宿生活圈水餃麵食館
+R110,Missing source,濃來早午餐
+R110,Unverified restaurant,濃來早午餐
+R111,Missing source,興大路宵夜鹹酥雞滷味
+R111,Unverified restaurant,興大路宵夜鹹酥雞滷味
+R112,Missing source,第一名爌肉飯
+R112,Unverified restaurant,第一名爌肉飯
+R113,Missing source,玩麵 Pasta 學府店
+R113,Unverified restaurant,玩麵 Pasta 學府店
+R114,Missing source,清一色牛肉麵 興大店
+R114,Unverified restaurant,清一色牛肉麵 興大店
+R115,Missing source,穀穀健康廚房-台中學府總店
+R115,Unverified restaurant,穀穀健康廚房-台中學府總店
+R116,Missing source,麥味登 台中學府店
+R116,Unverified restaurant,麥味登 台中學府店
+R117,Missing source,小蔥花乾拌麵（中興店）
+R117,Unverified restaurant,小蔥花乾拌麵（中興店）
+R118,Missing source,韓雞Bar 國光店
+R118,Unverified restaurant,韓雞Bar 國光店
+R119,Missing source,好菜 KÜISINE 國光店
+R119,Unverified restaurant,好菜 KÜISINE 國光店
+R120,Missing source,50米深嵐 國光店
+R120,Unverified restaurant,50米深嵐 國光店
+R121,Missing source,狸匠拉麵
+R121,Unverified restaurant,狸匠拉麵
+R122,Missing source,食いしん坊 (貪吃鬼咖啡廳)
+R122,Unverified restaurant,食いしん坊 (貪吃鬼咖啡廳)
+R123,Duplicate address,台中市南區興大路145號(圓廳1F)
+R123,Missing source,路易莎咖啡 興大圓廳店
+R123,Unverified restaurant,路易莎咖啡 興大圓廳店
+R124,Duplicate address,台中市南區興大路145號(圓廳1F)
+R124,Missing source,SUBWAY 興大圓廳店
+R124,Unverified restaurant,SUBWAY 興大圓廳店
+R125,Duplicate address,台中市南區興大路145號(圓廳1F)
+R125,Missing source,麥味登 興大圓廳店
+R125,Unverified restaurant,麥味登 興大圓廳店
+R126,Missing source,摩斯漢堡 興大西大門店
+R126,Unverified restaurant,摩斯漢堡 興大西大門店
+R127,Duplicate address,台中市南區興大路145號(圓廳2F)
+R127,Missing source,圓廳美食街-越南王
+R127,Unverified restaurant,圓廳美食街-越南王
+R128,Duplicate address,台中市南區興大路145號(圓廳2F)
+R128,Missing source,圓廳美食街-五花馬水餃館
+R128,Unverified restaurant,圓廳美食街-五花馬水餃館
+R129,Verified but missing last_verified date,香香小吃
+R130,Verified but missing last_verified date,興大南投意麵
+R131,Verified but missing last_verified date,唐山快餐麵食
+R132,Verified but missing last_verified date,餃佼者
+R133,Missing source,興大關東煮
+R133,Unverified restaurant,興大關東煮
+R134,Missing source,養生(素)苜蓿芽早餐
+R134,Unverified restaurant,養生(素)苜蓿芽早餐
+R135,Missing source,佳美西點麵包
+R135,Unverified restaurant,佳美西點麵包
+R136,Verified but missing last_verified date,胖嫂大餛飩(原胖嫂肉羹)
+R137,Verified but missing last_verified date,楊媽媽の店
+R138,Verified but missing last_verified date,云里定食 • 冷滷味
+R139,Verified but missing last_verified date,京都排骨(興大店)
+R140,Verified but missing last_verified date,池上飯包(永東街)
+R141,Verified but missing last_verified date,珍餚快餐店
+R142,Verified but missing last_verified date,飄香懷舊便當
+R143,Verified but missing last_verified date,恩溢麵店
+R144,Verified but missing last_verified date,小叮噹燴炒飯麵
+R145,Verified but missing last_verified date,三角街（興大加盟店）
+R146,Duplicate address,台中市南區仁義街88號
+R146,Verified but missing last_verified date,Oh! 小麵店
+R147,Verified but missing last_verified date,味興平價現炒
+R148,Verified but missing last_verified date,大陸水餃大王
+R149,Duplicate address,台中市南區仁義街109號
+R149,Verified but missing last_verified date,漁姬 壽司專賣
+R150,Verified but missing last_verified date,聞臭吃香 臭豆腐 總店
+R151,Verified but missing last_verified date,興大麻辣乾麵
+R152,Verified but missing last_verified date,極品軒鮮肉湯包美食館
+R153,Verified but missing last_verified date,夏一跳早餐店
+R154,Verified but missing last_verified date,欣新自助餐興大店
+R155,Verified but missing last_verified date,黃阿嬤的小廚房
+R156,Verified but missing last_verified date,老孫ㄟ餐館
+R157,Verified but missing last_verified date,卓吔食堂 - 特色麵食
+R158,Manual review required,興大郵局旁人氣炸物攤，鹹酥雞、雞排、甜不辣；同學宵夜首選
+R158,Missing source,小哥炸物（興大郵局旁）
+R158,Verified but missing last_verified date,小哥炸物（興大郵局旁）
+R158,Verified without evidence,小哥炸物（興大郵局旁）
+R159,Manual review required,興大郵局旁（興大路分店，與南門店不同），法式吐司、蛋餅、漢堡
+R159,Missing source,找餐店 Brunch 興大店
+R159,Verified but missing last_verified date,找餐店 Brunch 興大店
+R159,Verified without evidence,找餐店 Brunch 興大店
+R160,Manual review required,興大郵局旁平價早餐店（與南門路180號為不同分店），雞排堡、蛋餅
+R160,Missing source,夏一跳早餐店（興大路店）
+R160,Verified but missing last_verified date,夏一跳早餐店（興大路店）
+R160,Verified without evidence,夏一跳早餐店（興大路店）
+R161,Missing source,興大郵局前蔥油餅／抓餅攤
+R161,Unverified restaurant,興大郵局前蔥油餅／抓餅攤
+R162,Missing source,興大郵局旁紅豆餅車輪餅
+R162,Unverified restaurant,興大郵局旁紅豆餅車輪餅
+R163,Missing source,興大路現炒炒飯炒麵（郵局旁）
+R163,Unverified restaurant,興大路現炒炒飯炒麵（郵局旁）
+R164,Missing source,學府路口大腸麵線／臭豆腐攤
+R164,Unverified restaurant,學府路口大腸麵線／臭豆腐攤
+R165,Missing source,興大路傳統豆漿早餐店
+R165,Unverified restaurant,興大路傳統豆漿早餐店
+R166,Missing source,興大路加熱滷味攤（郵局側）
+R166,Unverified restaurant,興大路加熱滷味攤（郵局側）
+R167,Missing source,興大路古早味紅茶冰（郵局旁）
+R167,Unverified restaurant,興大路古早味紅茶冰（郵局旁）
+R168,Missing source,永東街口雞排鹹酥雞
+R168,Unverified restaurant,永東街口雞排鹹酥雞
+R169,Missing source,興大路水煎包／煎餃攤（郵局斜對面）
+R169,Unverified restaurant,興大路水煎包／煎餃攤（郵局斜對面）

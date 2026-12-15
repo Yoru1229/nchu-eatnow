@@ -1,0 +1,101 @@
+﻿id,field,old,new
+R025,food_type,西式,早餐
+R030,food_type,麵食小吃,火鍋
+R032,food_type,烤肉滷味,炸物
+R035,food_type,西式,咖啡廳
+R050,food_type,麵食小吃,火鍋
+R061,food_type,飯類,韓式
+R061,price_level,2,3
+R069,food_type,麵食小吃,火鍋
+R071,food_type,西式,早餐
+R072,food_type,西式,早餐
+R076,price_level,1,2
+R083,food_type,麵食小吃,火鍋
+R084,food_type,麵食小吃,火鍋
+R092,food_type,烤肉滷味,炸物
+R095,food_type,西式,咖啡廳
+R096,price_level,1,2
+R097,price_level,1,2
+R098,price_level,1,2
+R101,food_type,西式,早餐
+R102,food_type,西式,早餐
+R110,food_type,西式,早餐
+R116,food_type,西式,早餐
+R118,food_type,烤肉滷味,韓式
+R118,price_level,2,3
+R120,food_type,西式,早餐
+R121,price_level,2,3
+R122,food_type,西式,咖啡廳
+R122,price_level,2,3
+R123,food_type,飲料,咖啡廳
+R125,food_type,西式,早餐
+R127,price_level,1,2
+R128,price_level,1,2
+R134,food_type,素食,早餐
+R153,food_type,西式,早餐
+R156,price_level,1,2
+R158,food_type,烤肉滷味,炸物
+R159,food_type,西式,早餐
+R160,food_type,西式,早餐
+R165,food_type,麵食小吃,早餐
+R168,food_type,烤肉滷味,炸物
+R014,note,現榨果汁與烤吐司；營業至凌晨（自動補齊，建議核對Google Maps）,現榨果汁與烤吐司
+R014,note_en,,Fresh fruit juice and toasted sandwiches.
+R016,note,滷味與鹽酥雞；位於正老牌麵線糊前面（自動補齊，建議核對）,提供滷味與鹽酥雞
+R016,note_en,,Taiwanese braised snacks and fried chicken.
+R017,note,忠孝路94號；青菜30元、魷魚羹飯麵（自動補齊，建議核對）,提供魷魚羹及飯麵類餐點
+R017,note_en,,Squid soup with rice and noodle options.
+R018,note,老字號古早味紅茶與鮮榨果汁（自動補齊，建議核對）,古早味紅茶與鮮榨果汁
+R018,note_en,,Traditional Taiwanese black tea and fresh juice.
+R019,note,當歸鴨麵線、米血；週三常公休（自動補齊，建議核對）,當歸鴨麵線與米血；週三常公休
+R019,note_en,,Herbal duck vermicelli and rice blood cake.
+R020,note,復興路三段；牛丼約50元起；機器點餐（自動補齊，建議核對）,牛丼與日式咖哩；機器點餐
+R020,note_en,,Japanese beef rice bowls and curry.
+R021,note,日式咖哩；招牌起司豬排咖哩飯約200元（自動補齊，建議核對）,日式咖哩與起司豬排咖哩飯
+R021,note_en,,Japanese curry and cheese pork cutlet curry.
+R021,area,興大周邊,忠孝路夜市
+R021,area_en,Near NCHU,Zhongxiao Night Market
+R022,note_en,,Vegetarian radish cakes. Evening hours may vary.
+R023,note,素食；粉漿蛋餅、香椿水煎包（自動補齊，建議核對）,素食蛋餅及香椿水煎包
+R023,note_en,,Vegetarian egg pancakes and pan-fried buns.
+R029,area,興大周邊,興大校內
+R029,area_en,Near NCHU,NCHU Campus
+R030,note,個人小火鍋；類型依下拉選單歸入麵食小吃,個人小火鍋
+R030,note_en,,Individual Taiwanese hot pots.
+R034,note,高預算(分級3)測試店家；日式炸牛排定食用餐,日式炸牛排定食
+R034,note_en,,Japanese-style fried beef cutlet set meals.
+R035,note,高預算(分級3)測試店家；興大附近早午餐簡餐,早午餐與咖啡簡餐
+R035,note_en,,"Brunch, coffee and light meals."
+R050,note,高預算聚餐火鍋（類型依下拉選單歸入麵食小吃）,麻辣火鍋，適合多人聚餐
+R050,note_en,,Spicy hot pot for group dining.
+R064,area,興大周邊,興大校內
+R064,area_en,Near NCHU,NCHU Campus
+R069,note_en,,Taiwanese hot pots and seafood tofu pots.
+R076,area,興大周邊,興大校內
+R076,area_en,Near NCHU,NCHU Campus
+R083,note,高預算火鍋聚餐；營業至凌晨2點（類型歸入麵食小吃）,火鍋聚餐；營業至凌晨2點
+R083,note_en,,Hot pot for groups. Open until 2 AM.
+R084,note,王品集團平價石頭火鍋（分級3測試店家）,平價石頭火鍋
+R084,note_en,,Affordable stone hot pot.
+R108,note_en,,Fresh milk tea and bubble milk tea near the basketball courts.
+R108,area,興大周邊,興大校內
+R108,area_en,Near NCHU,NCHU Campus
+R109,area,興大周邊,興大校內
+R109,area_en,Near NCHU,NCHU Campus
+R123,area,興大周邊,興大校內
+R123,area_en,Near NCHU,NCHU Campus
+R124,area,興大周邊,興大校內
+R124,area_en,Near NCHU,NCHU Campus
+R125,area,興大周邊,興大校內
+R125,area_en,Near NCHU,NCHU Campus
+R126,area,興大周邊,興大校內
+R126,area_en,Near NCHU,NCHU Campus
+R127,area,興大周邊,興大校內
+R127,area_en,Near NCHU,NCHU Campus
+R128,area,興大周邊,興大校內
+R128,area_en,Near NCHU,NCHU Campus
+R129,note_en,,"Fried rice, noodles and braised pork rice, with late-night hours."
+R130,note_en,,"Nantou-style noodles, minced pork rice and braised side dishes."
+R137,note_en,,Home-style lunch boxes and rice meals.
+R142,note_en,,Affordable lunch boxes. May close early when sold out.
+R149,note_en,,"Sushi, Japanese rice bowls and hand rolls."
