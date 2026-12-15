@@ -158,6 +158,13 @@ nav{
   border:0;
 }
 
+.datanote{
+  margin:14px 4px 0;
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.7;
+}
+
 .stats{
   display:grid;
   grid-template-columns:repeat(4,1fr);
@@ -487,6 +494,8 @@ footer{
   <button id="random"></button>
 </section>
 
+<p id="datanote" class="datanote"></p>
+
 <section class="stats" id="stats"></section>
 
 <div class="toolbar">
@@ -744,6 +753,11 @@ function setup(){
     "Discover restaurants around NCHU and Zhongxiao Night Market. Your next meal is just a click away."
   );
 
+  $("datanote").textContent=tr(
+    "資料整理於 2026 年 12 月，營業時間請以店家公告為準。",
+    "Data compiled in December 2026. Opening hours may change, so please check with the restaurant."
+  );
+
   $("random").textContent=tr(
     "🎲 幫我選一間",
     "🎲 Surprise me"
@@ -968,10 +982,6 @@ function render(){
           rem<=60?"warning":"open"}">
           ● ${status}
         </div>
-
-        <small class="${r.verified?"open":"muted"}">
-          ${dataLabel(r)}
-        </small>
 
         <div class="bottom">
           <span class="price">
