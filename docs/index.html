@@ -158,6 +158,13 @@ nav{
   border:0;
 }
 
+.datanote{
+  margin:14px 4px 0;
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.7;
+}
+
 .stats{
   display:grid;
   grid-template-columns:repeat(4,1fr);
@@ -487,6 +494,8 @@ footer{
   <button id="random"></button>
 </section>
 
+<p id="datanote" class="datanote"></p>
+
 <section class="stats" id="stats"></section>
 
 <div class="toolbar">
@@ -532,7 +541,7 @@ const data = [
     "area": "忠孝路夜市",
     "food_type": "飯類",
     "address": "台中市南區忠孝路64-9號",
-    "phone": "",
+    "phone": "0920-868-657",
     "price_min": null,
     "price_max": null,
     "price_level": 1,
@@ -541,8 +550,8 @@ const data = [
     "source": "https://travel.yam.com/article/134562",
     "closed_days": "週五",
     "name_en": "Lurou Zhuang",
-    "last_verified": "",
-    "verification_method": "",
+    "last_verified": "2026-12-15",
+    "verification_method": "網路資料查核（非電話／現場確認）",
     "note_en": "",
     "food_type_en": "Rice Meals",
     "area_en": "Zhongxiao Night Market",
@@ -656,13 +665,13 @@ const data = [
     "source": "https://today.line.me/tw/v2/article/PQn8P8",
     "closed_days": "",
     "name_en": "Mingyang Sugarcane Milk",
-    "last_verified": "",
-    "verification_method": "",
+    "last_verified": "2026-12-15",
+    "verification_method": "網路資料查核（非電話／現場確認）",
     "note_en": "",
     "food_type_en": "Drinks",
     "area_en": "Zhongxiao Night Market",
     "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=%E8%8C%97%E9%99%BD%E7%94%98%E8%94%97%E7%89%9B%E5%A5%B6%E5%A4%A7%E7%8E%8B%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%8D%80%E5%BF%A0%E5%AD%9D%E8%B7%AF%E8%88%87%E5%90%88%E4%BD%9C%E8%A1%97%E4%BA%A4%E5%8F%89%E5%8F%A3%20%E5%8F%B0%E4%B8%AD",
-    "review_required": false,
+    "review_required": true,
     "hours": [
       {
         "day": 1,
@@ -716,13 +725,13 @@ const data = [
     "source": "https://today.line.me/tw/v2/article/PQn8P8",
     "closed_days": "週二",
     "name_en": "Weiquan Rice Cake",
-    "last_verified": "",
-    "verification_method": "",
+    "last_verified": "2026-12-15",
+    "verification_method": "網路資料查核（非電話／現場確認）",
     "note_en": "",
     "food_type_en": "Rice Meals",
     "area_en": "Zhongxiao Night Market",
     "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=%E5%91%B3%E6%B3%89%E7%B1%B3%E7%B3%95%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%8D%80%E5%BF%A0%E5%AD%9D%E8%B7%AF151%E8%99%9F%20%E5%8F%B0%E4%B8%AD",
-    "review_required": false,
+    "review_required": true,
     "hours": [
       {
         "day": 1,
@@ -826,13 +835,13 @@ const data = [
     "source": "https://supertaste.tvbs.com.tw/review/316631",
     "closed_days": "",
     "name_en": "Traditional Vermicelli Soup",
-    "last_verified": "",
-    "verification_method": "",
+    "last_verified": "2026-12-15",
+    "verification_method": "網路資料查核（非電話／現場確認）",
     "note_en": "",
     "food_type_en": "Noodles \u0026 Snacks",
     "area_en": "Zhongxiao Night Market",
     "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=%E6%AD%A3%E8%80%81%E7%89%8C%E9%BA%B5%E7%B7%9A%E7%B3%8A%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%8D%80%E5%90%88%E4%BD%9C%E8%A1%9770-2%E8%99%9F%20%E5%8F%B0%E4%B8%AD",
-    "review_required": false,
+    "review_required": true,
     "hours": [
       {
         "day": 1,
@@ -941,13 +950,13 @@ const data = [
     "source": "https://supertaste.tvbs.com.tw/review/316631",
     "closed_days": "",
     "name_en": "Ye Ye Jian Omurice",
-    "last_verified": "",
-    "verification_method": "",
+    "last_verified": "2026-12-15",
+    "verification_method": "網路資料查核（非電話／現場確認）",
     "note_en": "",
     "food_type_en": "Rice Meals",
     "area_en": "Zhongxiao Night Market",
     "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=%E5%A4%9C%E5%A4%9C%E8%A6%8B%E4%BE%86%E8%9B%8B%E5%8C%85%E9%A3%AF%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%8D%80%E5%BF%A0%E5%AD%9D%E8%B7%AF200-1%E8%99%9F%20%E5%8F%B0%E4%B8%AD",
-    "review_required": false,
+    "review_required": true,
     "hours": [
       {
         "day": 1,
@@ -1061,13 +1070,13 @@ const data = [
     "source": "https://travel.yam.com/article/113859",
     "closed_days": "",
     "name_en": "Tsai's Tofu Pudding",
-    "last_verified": "",
-    "verification_method": "",
+    "last_verified": "2026-12-15",
+    "verification_method": "網路資料查核（非電話／現場確認）",
     "note_en": "",
     "food_type_en": "Desserts",
     "area_en": "Zhongxiao Night Market",
     "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=%E8%94%A1%E5%AE%B6%E8%B1%86%E8%8A%B1%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%8D%80%E5%BF%A0%E5%AD%9D%E8%B7%AF111%E8%99%9F%20%E5%8F%B0%E4%B8%AD",
-    "review_required": false,
+    "review_required": true,
     "hours": [
       {
         "day": 1,
@@ -1171,18 +1180,18 @@ const data = [
     "name": "一日健食",
     "area": "興大周邊",
     "food_type": "健康餐",
-    "address": "",
-    "phone": "",
+    "address": "台中市南區學府路142號",
+    "phone": "0970-229-927",
     "price_min": 110,
     "price_max": 110,
     "price_level": 2,
     "verified": false,
     "note": "雞胸肉餐約110元；位於「正門」附近（推測為興大正門），上午與傍晚分兩段營業",
-    "source": "https://www.dcard.tw/f/nchu/p/241581611",
+    "source": "https://zisong.tw/district/taichung-south.html; https://sillycoupleblog.tw/taichung-south-food-dailyhealth/",
     "closed_days": "週一、週日",
     "name_en": "One Day Healthy Meals",
-    "last_verified": "",
-    "verification_method": "",
+    "last_verified": "2026-12-15",
+    "verification_method": "網路資料查核（非電話／現場確認）",
     "note_en": "",
     "food_type_en": "Healthy Meals",
     "area_en": "Near NCHU",
@@ -1256,8 +1265,8 @@ const data = [
     "source": "https://www.dcard.tw/f/nchu/p/241581611",
     "closed_days": "週六",
     "name_en": "Liangcang Healthy Meals",
-    "last_verified": "",
-    "verification_method": "",
+    "last_verified": "2026-12-15",
+    "verification_method": "網路資料查核（非電話／現場確認）",
     "note_en": "",
     "food_type_en": "Healthy Meals",
     "area_en": "Near NCHU",
@@ -1846,13 +1855,13 @@ const data = [
     "source": "",
     "closed_days": "週日",
     "name_en": "A Xi Radish Cake",
-    "last_verified": "",
-    "verification_method": "",
+    "last_verified": "2026-12-15",
+    "verification_method": "網路資料查核（非電話／現場確認）",
     "note_en": "Vegetarian radish cakes. Evening hours may vary.",
     "food_type_en": "Vegetarian",
     "area_en": "Near NCHU",
     "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=%E9%98%BF%E5%96%9C%E5%AE%B6%E8%98%BF%E8%94%94%E7%B3%95%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%8D%80%E5%AD%B8%E5%BA%9C%E8%B7%AF146%E5%B7%B7%20%E5%8F%B0%E4%B8%AD",
-    "review_required": false,
+    "review_required": true,
     "hours": [
       {
         "day": 1,
@@ -6666,13 +6675,13 @@ const data = [
     "source": "",
     "closed_days": "週一",
     "name_en": "Feicui Northern Noodles",
-    "last_verified": "",
-    "verification_method": "",
+    "last_verified": "2026-12-15",
+    "verification_method": "網路資料查核（非電話／現場確認）",
     "note_en": "",
     "food_type_en": "Noodles \u0026 Snacks",
     "area_en": "Near NCHU",
     "maps_url": "https://www.google.com/maps/search/?api=1\u0026query=%E7%BF%A1%E7%BF%A0%E5%8C%97%E6%96%B9%E9%BA%B5%E9%A3%9F%E9%A4%A8%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E5%8D%97%E5%8D%80%E4%BB%81%E7%BE%A9%E8%A1%973%E8%99%9F%20%E5%8F%B0%E4%B8%AD",
-    "review_required": false,
+    "review_required": true,
     "hours": [
       {
         "day": 2,
@@ -9531,8 +9540,8 @@ const data = [
     "source": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ8VnUNxs9aTQRFU_gzj4uTIk",
     "closed_days": "週六",
     "name_en": "Pang Sao Wontons",
-    "last_verified": "",
-    "verification_method": "",
+    "last_verified": "2026-12-15",
+    "verification_method": "網路資料查核（非電話／現場確認）",
     "note_en": "",
     "food_type_en": "Noodles \u0026 Snacks",
     "area_en": "Near NCHU",
@@ -10966,8 +10975,8 @@ const data = [
     "source": "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ7QLIBSM9aTQRP9swS01aDDA",
     "closed_days": "週一",
     "name_en": "Zhuoye Noodles",
-    "last_verified": "",
-    "verification_method": "",
+    "last_verified": "2026-12-15",
+    "verification_method": "網路資料查核（非電話／現場確認）",
     "note_en": "",
     "food_type_en": "Noodles \u0026 Snacks",
     "area_en": "Near NCHU",
@@ -11975,6 +11984,11 @@ function setup(){
     "Discover restaurants around NCHU and Zhongxiao Night Market. Your next meal is just a click away."
   );
 
+  $("datanote").textContent=tr(
+    "資料整理於 2026 年 12 月，營業時間請以店家公告為準。",
+    "Data compiled in December 2026. Opening hours may change, so please check with the restaurant."
+  );
+
   $("random").textContent=tr(
     "🎲 幫我選一間",
     "🎲 Surprise me"
@@ -12199,10 +12213,6 @@ function render(){
           rem<=60?"warning":"open"}">
           ● ${status}
         </div>
-
-        <small class="${r.verified?"open":"muted"}">
-          ${dataLabel(r)}
-        </small>
 
         <div class="bottom">
           <span class="price">
