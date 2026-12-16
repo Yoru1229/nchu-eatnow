@@ -4,7 +4,7 @@
 
 給國立中興大學（台中）學生使用的中英雙語餐廳查詢系統，幫你回答一個問題：**今天吃什麼？**
 
-**🌐 線上網站：** https://YOUR-ACCOUNT.github.io/nchu-eatnow/
+**🌐 線上網站：** https://Yoru1229.github.io/nchu-eatnow/
 （用手機直接打開就能用，不用安裝）
 
 [English](README.md)
