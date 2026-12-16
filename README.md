@@ -4,7 +4,7 @@
 
 A bilingual (中文 / English) restaurant finder for students at National Chung Hsing University (NCHU), Taichung, Taiwan. It helps you answer one question: *what should I eat today?*
 
-**🌐 Live website:** https://YOUR-ACCOUNT.github.io/nchu-eatnow/
+**🌐 Live website:** https://Yoru1229.github.io/nchu-eatnow/
 *(open it on your phone, no installation needed)*
 
 [繁體中文說明](README_zh-TW.md)
