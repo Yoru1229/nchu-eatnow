@@ -118,7 +118,3 @@ Push the project to GitHub, then go to **Settings → Pages**, choose the `main`
 - Excluded restaurants in the C++ program are only remembered during the current session.
 - The website is a snapshot and does not update by itself.
 - The web version and the C++ version each contain their own filtering logic, so a rule change needs to be made in both.
-
-## Team
-
-[Group number] · [Member A] · [Member B] · [Member C]
